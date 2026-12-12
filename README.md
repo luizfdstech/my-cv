@@ -15,10 +15,10 @@
 ---
 ### Work Experience
 **Till Mobilidade - Technical Lead** • `Feb 2026 – July 2026`
-> Led Cloud-Native modernization using AKS, Kubernetes, and a hybrid architecture (modular monolith + targeted microservices) to scale high-throughput real-time workloads while keeping core operations lean.
+> Led Cloud-Native modernization using GKE, Kubernetes, and a hybrid architecture (modular monolith + targeted microservices) to scale high-throughput real-time workloads while keeping core operations lean.
 
 * **60% faster infrastructure provisioning with Terraform IaC.**
-* **$50K+ in cumulative cloud cost savings through FinOps strategies.**
+* **R$50K+ in cumulative cloud cost savings through FinOps strategies.**
 * **7+ engineering teams enabled through platform standardization.**
 
 **Microsoft - Platform & SRE** • `Apr 2024 – Dec 2025`
