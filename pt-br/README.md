@@ -1,50 +1,38 @@
-# LUIZ FRANCISCO DA SILVA
-**Platform Engineering Specialist | Multi-Cloud | Kubernetes • Terraform • CI/CD**
+### Luiz Francisco da Silva
 
-`São Paulo, Brasil` • [E-mail](mailto:luizfds.tech@gmail.com) • [LinkedIn](https://linkedin.com/in/lfdsilva) • [GitHub](https://github.com/luizfdstech)
-
----
-## RESUMO PROFISSIONAL
-> Engenheiro de Confiabilidade de Sites (SRE) com sólida trajetória no suporte a ambientes críticos de escala global na Microsoft, operando sob SLA de 99,9%+ em arquiteturas multi-região. Autor publicado na área de tecnologia, utilizo minha experiência técnica e visão consultiva para transformar infraestrutura em vantagem competitiva e eficiência financeira (FinOps).
-
-**Resultados de Impacto:**
-- -60% tempo de provisionamento (IaC) e -35% no MTTR.
-- +15% frequência de deploys (GitOps/Kubernetes).
-- Expertise Multi-cloud: Azure, AWS e GCP.
-  
-Focado em arquitetar soluções que equilibrem inovação tecnológica com estabilidade e redução de custos operacionais para grandes organizações.
+`SRE | Cloud & Platform` • `São Paulo, Brasil` • [E-mail](mailto:luizfds.tech@gmail.com) • [LinkedIn](https://linkedin.com/in/lfdsilva) • [GitHub](https://github.com/luizfdstech)
 
 ---
-## STACK TECNOLÓGICA & DOMÍNIOS
+### Resumo Profissional
 
-* **Cloud & Providers:** Microsoft Azure (Expert), AWS, Google Cloud Platform (GCP)
-* **Infrastructure as Code (IaC):** Terraform, Bicep, CloudFormation, Ansible
-* **Containerization & Orchestration:** Kubernetes (AKS/EKS), Docker, Helm
-* **CI/CD & GitOps:** Azure DevOps, GitHub Actions, ArgoCD, GitLab CI
-* **Observability (SRE):** Prometheus, Grafana, ELK Stack, OpenTelemetry, Datadog
-* **Security & FinOps:** Checkov, Azure Cost Management, Terragrunt
+> Engenheiro SRE e de Plataforma com experiência em arquiteturas Cloud Native, automação de infraestrutura e sistemas de missão crítica. Atuo com foco em confiabilidade, escalabilidade e eficiência operacional em ambientes multicloud.
+
+**Experiência em arquitetura, automação e otimização de ambientes Cloud Native escaláveis e resilientes em Azure, AWS, GCP e Kubernetes.**
 
 ---
-## EXPERIÊNCIA PROFISSIONAL
+### Stack
 
-### Till Mobilidade e Tecnologia | Principal Cloud & Platform Engineer
-*Fev 2026 – Julho 2026*
-* **Liderança de Plataforma:** Liderança técnica na construção de uma plataforma de IDP (Internal Developer Platform), reduzindo a carga cognitiva de 20+ desenvolvedores.
-* **Arquitetura Estratégica:** Decisão tecnológica sobre stack de containers e malha de serviços, garantindo escalabilidade para suportar milhares de requisições por segundo.
-* **Governança:** Implementação de guardrails de segurança e custos (FinOps) no ciclo de vida do desenvolvimento.
+> Cloud (AWS, Azure, GCP) • Kubernetes • SRE & Observabilidade (Prometheus, Azure Monitor, Grafana, Capacity Planning) • IaC & CI/CD (Terraform, Ansible, Helm, GitLab, Jenkins) • Linguagens (Golang, TypeScript, JavaScript, Python).
 
-### Microsoft | Cloud & Platform Engineer | SRE
-*Abr 2024 – Dez 2025*
-* **Escalabilidade Global:** Sustentação de arquiteturas críticas multi-região (SLA 99.9%+) suportando 20+ times de engenharia.
-* **Eficiência Operacional:** Redução de **60% no tempo de provisionamento** através da padronização de IaC com Terraform e Bicep.
-* **Resiliência:** Redução de **35% no MTTR** com a implementação de malhas de observabilidade (Prometheus/Grafana) e resposta automática a incidentes.
-* **Modernização:** Orquestração de workloads críticos em **12+ clusters AKS**, otimizando o consumo de recursos via FinOps.
 ---
-## FORMAÇÃO E CERTIFICAÇÕES
-* **Certificações:** AZ-104, AZ-305, AZ-400, AWS EKS Primer, AWS Security Fundamentals, AWS Lambda e GCP Cloud Fundaments
-* **Graduação:** Engenharia de Software – Anhanguera
+### Experiências
 
-## IDIOMAS
-* **Inglês:** Avançado / Fluente (Experiência técnica em ambientes globais).
-* **Português:** Nativo.
-* **Espanhol:** Técnico.
+**Till Mobilidade - Technical Lead** • `Fev 2026 – Jul 2026`
+> Liderei a modernização Cloud Native com GKE, Kubernetes e arquitetura híbrida (monólito modular e microsserviços estratégicos), escalando cargas de trabalho em tempo real e alto volume, mantendo as operações centrais enxutas.
+
+* **60% mais agilidade no provisionamento de infraestrutura com Terraform IaC.**
+* **R$50 mil+ em economia acumulada com estratégias de FinOps.**
+* **7+ equipes de engenharia capacitadas por meio da padronização de plataformas.**
+
+**Microsoft - Platform & SRE** • `Abr 2024 – Dez 2025`
+> Atuei no suporte a arquiteturas críticas em nuvem e múltiplas regiões, gerenciando workloads em AKS e impulsionando a escalabilidade, confiabilidade e eficiência operacional por meio de Terraform, Bicep, observabilidade, automação e práticas de FinOps.
+
+* **99,9%+ de disponibilidade em ambientes multirregionais, atendendo a mais de 20 equipes de engenharia.**
+* **40% mais agilidade no provisionamento com Terraform e Bicep.**
+* **35% de redução no MTTR com Prometheus e Grafana.**
+* **12+ clusters AKS gerenciados, com otimização de recursos por meio de FinOps.**
+---
+### Formação e Idiomas
+
+* **Formação:** Bacharelado em Engenharia de Software – Anhanguera • `Expectativa Dez 2028`
+* **Inglês:** Intermediário Avançado - **Português:** Nativo - **Francês:** Básico
